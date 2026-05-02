@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
+import logoData from "../koreai-logo.jpg.png";
 import {
   ArrowRight,
   BarChart3,
@@ -7,12 +8,10 @@ import {
   CalendarCheck,
   Download,
   Handshake,
-  Leaf,
   Mail,
   MapPin,
   Menu,
   MessageCircle,
-  Mountain,
   Phone,
   ShieldCheck,
   Sprout,
@@ -142,7 +141,7 @@ export default function App() {
         <div className="header-inner">
           <a href="#home" className="brand">
             <span className="brand-logo">
-              <img src="/koreai-logo.webp" alt="Koreai Farms & Retreat logo" />
+              <img src={logoData} alt="Koreai Farms & Retreat logo" />
             </span>
             <span>
               <span className="brand-koreai">KOREAI</span>
@@ -190,7 +189,7 @@ export default function App() {
         <div className="container hero-grid">
           <motion.div initial="hidden" animate="visible" variants={fadeUp} transition={{ duration: 0.7 }}>
             <div className="pretitle">
-              <img src="/koreai-logo.webp" alt="Koreai Farms & Retreat logo" />
+              <img src={logoData} alt="Koreai Farms & Retreat logo" />
               <span>Premium Eco-Retreat Investment Opportunity • Guyana</span>
             </div>
 
@@ -483,7 +482,7 @@ export default function App() {
             </label>
 
             <button type="submit" className="button button-gold submit-button">Request Investor Package</button>
-            <p className="form-note">Replace the Formspree link with your live form endpoint before launch.</p>
+            <p className="form-note">Form connected securely through Formspree.</p>
           </form>
         </div>
       </section>
